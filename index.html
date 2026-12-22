@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contrast Proof | Text color audit</title><link rel="stylesheet" href="./style.css"></head>
+<body><main><header><h1>Contrast Proof</h1><p>Test a text color against its surface. Start with a pair from the Borrow Bench catalog or edit the colors yourself.</p></header>
+<label for="sample">Starting pair</label><select id="sample"></select>
+<div class="bench"><section aria-labelledby="preview"><h2 id="preview">Type specimen</h2>
+<div id="swatch"><span>The next shelf is B2.</span></div></section>
+<section aria-labelledby="measure"><h2 id="measure">Measurement</h2>
+<form id="controls"><div class="fields"><label>Text color <input id="ink" type="color"></label>
+<label>Surface color <input id="paper" type="color"></label></div>
+<label><input id="large" type="checkbox"> Use large text (24 px)</label></form>
+<p role="status" id="result"></p></section></div>
+<section><h2>Catalog audit</h2><p>Three text pairs sampled from the catalog stylesheet. The faded caption in the selector is a separate practice case.</p>
+<ul id="report"></ul></section>
+<footer>This checks opaque, solid text and backgrounds. Images, focus indicators, keyboard behavior and screen-reader support need separate review.</footer>
+</main><script type="module" src="./app.mjs"></script></body></html>
