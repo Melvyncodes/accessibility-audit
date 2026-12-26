@@ -39,3 +39,20 @@ for (const control of [ink,paper]) control.addEventListener("input",() => {
 });
 large.addEventListener("change",render);
 loadSample();
+
+const pairValues=document.createElement('p');
+pairValues.id='pair-values';
+const swap=document.createElement('button');
+swap.type='button';
+swap.textContent='Swap colors';
+byId('controls').append(swap,pairValues);
+function describePair(){pairValues.textContent=ink.value+' on '+paper.value;}
+swap.onclick=()=>{
+ [ink.value,paper.value]=[paper.value,ink.value];
+ sample.value='custom';
+ render();
+ describePair();
+};
+sample.addEventListener('change',describePair);
+for(const input of [ink,paper])input.addEventListener('input',describePair);
+describePair();

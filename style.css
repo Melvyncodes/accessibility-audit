@@ -18,3 +18,13 @@ li { padding: .8rem 0; border-bottom: 1px solid #565c65; }
 footer { max-width: 65ch; margin-top: 2rem; }
 :focus-visible { outline: 3px solid #1a65a6; outline-offset: 2px; }
 @media(max-width: 44rem) { .bench { grid-template-columns: 1fr; } }
+
+
+/* Swap foreground and background colors and expose exact hex values */
+#controls button{padding:.65rem;background:transparent;color:inherit;border:1px solid currentColor;font:inherit;margin-top:1rem}#pair-values{font:1rem/1.6 monospace}#report li{padding-block:.6rem}#result{font-variant-numeric:tabular-nums}
+:where(h1,h2,h3){text-wrap:balance}
+:where(button,summary,a,input,textarea,select):focus-visible{outline:3px solid currentColor;outline-offset:3px}
+:where(button,select,summary){cursor:pointer}
+:where(button:disabled,select:disabled){cursor:default}
+@media(max-width:40rem){main,fieldset,section,article,form,form>*{min-width:0}h1,h2,h3,p,li,dd{overflow-wrap:anywhere}input:not([type=checkbox]):not([type=radio]),textarea,select{font-size:16px;max-width:100%}button,summary{min-height:44px}}
+@media(prefers-reduced-motion:no-preference){button:not(:disabled){transition:filter .16s ease,box-shadow .16s ease}button:not(:disabled):hover{filter:brightness(1.08);box-shadow:0 2px 7px #0002}}
