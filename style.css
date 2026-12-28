@@ -1,22 +1,22 @@
 * { box-sizing: border-box; }
-body { margin: 0; background: #f1f3f6; color: #0b0c0c; font: 1.0625rem/1.55 "Public Sans", "Segoe UI", sans-serif; }
+body { margin: 0; background: #F7F5EF; color: #202B20; font: 1.0625rem/1.55 "Public Sans", "Segoe UI", sans-serif; }
 main { max-width: 66rem; margin: auto; padding: clamp(1rem, 5vw, 4rem); }
-header { border-top: .55rem solid #1a65a6; }
+header { border-top: .55rem solid #A52A1C; }
 h1 { font-size: clamp(2.7rem, 8vw, 5.6rem); letter-spacing: -.055em; margin: .2em 0; line-height: 1.1; }
 h2 { font-size: 1.28rem; }
 p { max-width: 62ch; }
 select { display: block; max-width: 100%; padding: .55rem; font: inherit; margin: .3rem 0 1.5rem; }
-.bench { display: grid; grid-template-columns: 1.1fr 1fr; background: white; border-block: 2px solid #0b0c0c; }
+.bench { display: grid; grid-template-columns: 1.1fr 1fr; background: #FFFDF8; border-block: 2px solid #202B20; }
 .bench section { padding: 1rem; min-width: 0; }
-#swatch { min-height: 9rem; display: grid; place-items: center; border: 1px solid #565c65; }
+#swatch { min-height: 9rem; display: grid; place-items: center; border: 1px solid #43543B; }
 .fields { display: flex; flex-wrap: wrap; gap: 1.2rem; margin-bottom: .8rem; }
 input[type=color] { display: block; width: 4rem; height: 2.5rem; }
 #result, li { font: 1rem/1.55 Consolas, monospace; }
-#result { border-left: .4rem solid #1a65a6; padding-left: .65rem; }
+#result { border-left: .4rem solid #A52A1C; padding-left: .65rem; }
 ul { list-style: none; padding: 0; }
-li { padding: .8rem 0; border-bottom: 1px solid #565c65; }
+li { padding: .8rem 0; border-bottom: 1px solid #43543B; }
 footer { max-width: 65ch; margin-top: 2rem; }
-:focus-visible { outline: 3px solid #1a65a6; outline-offset: 2px; }
+:focus-visible { outline: 3px solid #A52A1C; outline-offset: 2px; }
 @media(max-width: 44rem) { .bench { grid-template-columns: 1fr; } }
 
 
@@ -28,3 +28,13 @@ footer { max-width: 65ch; margin-top: 2rem; }
 :where(button:disabled,select:disabled){cursor:default}
 @media(max-width:40rem){main,fieldset,section,article,form,form>*{min-width:0}h1,h2,h3,p,li,dd{overflow-wrap:anywhere}input:not([type=checkbox]):not([type=radio]),textarea,select{font-size:16px;max-width:100%}button,summary{min-height:44px}}
 @media(prefers-reduced-motion:no-preference){button:not(:disabled){transition:filter .16s ease,box-shadow .16s ease}button:not(:disabled):hover{filter:brightness(1.08);box-shadow:0 2px 7px #0002}}
+
+/* Sage, off-white and tomato red */
+header{border-top-color:#E8412C}
+.bench section:first-child{background:#9CAF88}
+#controls button{background:#202B20;color:#F7F5EF}
+#result{border-left-color:#E8412C}
+#report li{border-bottom-color:#9CAF88}
+@media screen {
+  :is(button,a,select,input,textarea,summary):focus-visible { outline: 3px solid #202B20; outline-offset: 3px; box-shadow: 0 0 0 3px #FFFDF8; }
+}
